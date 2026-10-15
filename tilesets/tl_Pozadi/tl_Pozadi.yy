@@ -3,9 +3,10 @@
   "%Name":"tl_Pozadi",
   "autoTileSets":[],
   "macroPageTiles":{
-    "SerialiseHeight":0,
-    "SerialiseWidth":0,
-    "TileSerialiseData":[],
+    "SerialiseHeight":5,
+    "SerialiseWidth":17,
+    "TileCompressedData":[-64,0,-3,46,-12,0,-3,46,-2,0,1,46,],
+    "TileDataFormat":1,
   },
   "name":"tl_Pozadi",
   "out_columns":8,
