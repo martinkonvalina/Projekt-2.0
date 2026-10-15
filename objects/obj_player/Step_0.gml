@@ -1,0 +1,37 @@
+var hor = keyboard_check(ord("D")) - keyboard_check(ord("A"));
+var ver = keyboard_check(ord("S")) - keyboard_check(ord("W"));
+
+var dx = move_speed * hor;
+var dy = move_speed * ver;
+
+x = clamp(x, 10, 1490);
+y = clamp(y, 8, 992);
+
+if(hor!=0 or ver!=0)
+{
+    if (ver>0) sprite_index = player_down_go; 
+    else if (ver<0) sprite_index = player_up_go;
+    else if (hor>0) sprite_index = player_right_go; 
+    else if (hor<0) sprite_index = player_left_go;
+        
+    facing = point_direction(0, 0, hor, ver);
+}
+else 
+{
+    
+    if (sprite_index == player_down_go) sprite_index = player_down
+    else if (sprite_index == player_up_go) sprite_index = player_up;
+    else if (sprite_index ==player_right_go) sprite_index = player_right;
+    else if (sprite_index == player_left_go) sprite_index = player_left
+    
+}
+
+if (!place_meeting(x + dx, y, obj_player_dum))
+{
+
+    move_and_collide(dx, 0, tilemap, undefined,undefined,undefined,move_speed,move_speed);
+}
+if (!place_meeting(x, y + dy, obj_player_dum))
+{
+    move_and_collide(0, dy, tilemap,undefined,undefined,undefined,move_speed,move_speed);
+}
