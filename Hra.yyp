@@ -31,6 +31,7 @@
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
     {"id":{"name":"les","path":"rooms/les/les.yy",},},
     {"id":{"name":"Colize","path":"sprites/Colize/Colize.yy",},},
+    {"id":{"name":"obchod_sprite","path":"sprites/obchod_sprite/obchod_sprite.yy",},},
     {"id":{"name":"player_down_go","path":"sprites/player_down_go/player_down_go.yy",},},
     {"id":{"name":"player_down","path":"sprites/player_down/player_down.yy",},},
     {"id":{"name":"player_down1","path":"sprites/player_down1/player_down1.yy",},},
