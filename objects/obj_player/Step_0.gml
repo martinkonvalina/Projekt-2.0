@@ -26,12 +26,12 @@ else
     
 }
 
-if (!place_meeting(x + dx, y, obj_player_dum))
+if (!place_meeting(x + dx, y, obj_obchod) && !place_meeting(x + dx, y, obj_voda))
 {
 
     move_and_collide(dx, 0, tilemap, undefined,undefined,undefined,move_speed,move_speed);
 }
-if (!place_meeting(x, y + dy, obj_player_dum))
+if (!place_meeting(x, y + dy, obj_obchod)&& !place_meeting(x, y + dy, obj_voda))
 {
     move_and_collide(0, dy, tilemap,undefined,undefined,undefined,move_speed,move_speed);
 }

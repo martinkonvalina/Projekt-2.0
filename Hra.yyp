@@ -27,8 +27,10 @@
   "resources":[
     {"id":{"name":"fn_1","path":"fonts/fn_1/fn_1.yy",},},
     {"id":{"name":"obj_Controler","path":"objects/obj_Controler/obj_Controler.yy",},},
+    {"id":{"name":"obj_obchod","path":"objects/obj_obchod/obj_obchod.yy",},},
     {"id":{"name":"obj_player_dum","path":"objects/obj_player_dum/obj_player_dum.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
+    {"id":{"name":"obj_voda","path":"objects/obj_voda/obj_voda.yy",},},
     {"id":{"name":"les","path":"rooms/les/les.yy",},},
     {"id":{"name":"Colize","path":"sprites/Colize/Colize.yy",},},
     {"id":{"name":"obchod_sprite","path":"sprites/obchod_sprite/obchod_sprite.yy",},},
@@ -44,6 +46,7 @@
     {"id":{"name":"player_up","path":"sprites/player_up/player_up.yy",},},
     {"id":{"name":"Pozadi","path":"sprites/Pozadi/Pozadi.yy",},},
     {"id":{"name":"Sprite13","path":"sprites/Sprite13/Sprite13.yy",},},
+    {"id":{"name":"voda","path":"sprites/voda/voda.yy",},},
     {"id":{"name":"tl_kolize","path":"tilesets/tl_kolize/tl_kolize.yy",},},
     {"id":{"name":"tl_Pozadi","path":"tilesets/tl_Pozadi/tl_Pozadi.yy",},},
   ],
