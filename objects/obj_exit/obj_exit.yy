@@ -1,9 +1,11 @@
 {
   "$GMObject":"",
-  "%Name":"obj_player_dum",
-  "eventList":[],
+  "%Name":"obj_exit",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":4,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"obj_player_dum",
+  "name":"obj_exit",
   "overriddenProperties":[],
   "parent":{
     "name":"Object",
@@ -27,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_exit",
+    "path":"sprites/spr_exit/spr_exit.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

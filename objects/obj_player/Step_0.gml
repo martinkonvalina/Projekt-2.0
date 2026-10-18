@@ -35,3 +35,5 @@ if (!place_meeting(x, y + dy, obj_obchod)&& !place_meeting(x, y + dy, obj_voda)&
 {
     move_and_collide(0, dy, tilemap,undefined,undefined,undefined,move_speed,move_speed);
 }
+
+
