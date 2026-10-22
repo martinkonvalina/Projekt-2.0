@@ -52,6 +52,7 @@
     {"id":{"name":"player_up","path":"sprites/player_up/player_up.yy",},},
     {"id":{"name":"Pozadi","path":"sprites/Pozadi/Pozadi.yy",},},
     {"id":{"name":"rychlost","path":"sprites/rychlost/rychlost.yy",},},
+    {"id":{"name":"spr_noviny","path":"sprites/spr_noviny/spr_noviny.yy",},},
     {"id":{"name":"spr_ohen","path":"sprites/spr_ohen/spr_ohen.yy",},},
     {"id":{"name":"Sprite13","path":"sprites/Sprite13/Sprite13.yy",},},
     {"id":{"name":"voda","path":"sprites/voda/voda.yy",},},
