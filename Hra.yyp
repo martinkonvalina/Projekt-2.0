@@ -42,7 +42,6 @@
     {"id":{"name":"les","path":"rooms/les/les.yy",},},
     {"id":{"name":"obchod","path":"rooms/obchod/obchod.yy",},},
     {"id":{"name":"skilltree","path":"objects/skilltree/skilltree.yy",},},
-    {"id":{"name":"les","path":"rooms/les/les.yy",},},
     {"id":{"name":"script_skilltree","path":"scripts/script_skilltree/script_skilltree.yy",},},
     {"id":{"name":"cas","path":"sprites/cas/cas.yy",},},
     {"id":{"name":"Colize","path":"sprites/Colize/Colize.yy",},},
