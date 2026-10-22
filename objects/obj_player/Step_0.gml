@@ -1,3 +1,4 @@
+if (global.skilltree_open) exit;
 var hor = keyboard_check(ord("D")) - keyboard_check(ord("A"));
 var ver = keyboard_check(ord("S")) - keyboard_check(ord("W"));
 
@@ -35,3 +36,4 @@ if (!place_meeting(x, y + dy, obj_obchod)&& !place_meeting(x, y + dy, obj_voda)&
 {
     move_and_collide(0, dy, tilemap,undefined,undefined,undefined,move_speed,move_speed);
 }
+if (keyboard_check_pressed(ord("T"))) skilltree_open();
