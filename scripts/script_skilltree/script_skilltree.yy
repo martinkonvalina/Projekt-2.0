@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"script_skilltree",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"script_skilltree",
+  "parent":{
+    "name":"skripty",
+    "path":"folders/skripty.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
