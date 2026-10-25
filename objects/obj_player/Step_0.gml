@@ -19,21 +19,20 @@ if(hor!=0 or ver!=0)
 }
 else 
 {
-    
-    if (sprite_index == player_down_go) sprite_index = player_down
+    if (sprite_index == player_down_go) sprite_index = player_down;
     else if (sprite_index == player_up_go) sprite_index = player_up;
-    else if (sprite_index ==player_right_go) sprite_index = player_right;
-    else if (sprite_index == player_left_go) sprite_index = player_left
-    
+    else if (sprite_index == player_right_go) sprite_index = player_right;
+    else if (sprite_index == player_left_go) sprite_index = player_left;
 }
 
-if (!place_meeting(x + dx, y, obj_obchod) && !place_meeting(x + dx, y, obj_voda)&& !place_meeting(x + dx, y, obj_ohen))
+// Přidána kontrola kolize pro obj_strom a obj_maliny
+if (!place_meeting(x + dx, y, obj_obchod) && !place_meeting(x + dx, y, obj_voda) && !place_meeting(x + dx, y, obj_ohen) && !place_meeting(x + dx, y, obj_strom) && !place_meeting(x + dx, y, obj_maliny))
 {
+    move_and_collide(dx, 0, tilemap, undefined, undefined, undefined, move_speed, move_speed);
+}
+if (!place_meeting(x, y + dy, obj_obchod) && !place_meeting(x, y + dy, obj_voda) && !place_meeting(x, y + dy, obj_ohen) && !place_meeting(x, y + dy, obj_strom) && !place_meeting(x, y + dy, obj_maliny))
+{
+    move_and_collide(0, dy, tilemap, undefined, undefined, undefined, move_speed, move_speed);
+}
 
-    move_and_collide(dx, 0, tilemap, undefined,undefined,undefined,move_speed,move_speed);
-}
-if (!place_meeting(x, y + dy, obj_obchod)&& !place_meeting(x, y + dy, obj_voda)&&!place_meeting(x, y + dy, obj_ohen))
-{
-    move_and_collide(0, dy, tilemap,undefined,undefined,undefined,move_speed,move_speed);
-}
 if (keyboard_check_pressed(ord("T"))) skilltree_open();
