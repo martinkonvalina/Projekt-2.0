@@ -1,10 +1,10 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_maliny",
-  "bboxMode":0,
-  "bbox_bottom":51,
+  "bboxMode":2,
+  "bbox_bottom":52,
   "bbox_left":9,
-  "bbox_right":49,
+  "bbox_right":48,
   "bbox_top":12,
   "collisionKind":2,
   "collisionTolerance":0,
