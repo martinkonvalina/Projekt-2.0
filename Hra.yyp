@@ -84,6 +84,7 @@
     {"id":{"name":"rychlost","path":"sprites/rychlost/rychlost.yy",},},
     {"id":{"name":"spr_exit","path":"sprites/spr_exit/spr_exit.yy",},},
     {"id":{"name":"spr_jablko","path":"sprites/spr_jablko/spr_jablko.yy",},},
+    {"id":{"name":"spr_lahev","path":"sprites/spr_lahev/spr_lahev.yy",},},
     {"id":{"name":"spr_maliny","path":"sprites/spr_maliny/spr_maliny.yy",},},
     {"id":{"name":"spr_noviny","path":"sprites/spr_noviny/spr_noviny.yy",},},
     {"id":{"name":"spr_ohen","path":"sprites/spr_ohen/spr_ohen.yy",},},
