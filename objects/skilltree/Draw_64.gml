@@ -14,13 +14,13 @@ draw_text(960, 400, "SKILLTREE");
 draw_sprite(okno, 0, 672, 465);
 draw_sprite_ext(rychlost, 0, 760, 539, 2, 2, 0, c_white, 1);
 
-if (global.rychlost >= 1) draw_sprite(kolecko, 1, 724, 619); else draw_sprite(kolecko, 0, 724, 619);
-if (global.rychlost >= 2) draw_sprite(kolecko, 1, 742, 619); else draw_sprite(kolecko, 0, 742, 619);
-if (global.rychlost >= 3) draw_sprite(kolecko, 1, 760, 619); else draw_sprite(kolecko, 0, 760, 619);
-if (global.rychlost >= 4) draw_sprite(kolecko, 1, 778, 619); else draw_sprite(kolecko, 0, 778, 619);
-if (global.rychlost >= 5) draw_sprite(kolecko, 1, 796, 619); else draw_sprite(kolecko, 0, 796, 619);
+if (global.move_speed >= 1) draw_sprite(kolecko, 1, 724, 619); else draw_sprite(kolecko, 0, 724, 619);
+if (global.move_speed >= 2) draw_sprite(kolecko, 1, 742, 619); else draw_sprite(kolecko, 0, 742, 619);
+if (global.move_speed >= 3) draw_sprite(kolecko, 1, 760, 619); else draw_sprite(kolecko, 0, 760, 619);
+if (global.move_speed >= 4) draw_sprite(kolecko, 1, 778, 619); else draw_sprite(kolecko, 0, 778, 619);
+if (global.move_speed >= 5) draw_sprite(kolecko, 1, 796, 619); else draw_sprite(kolecko, 0, 796, 619);
 
-if (global.rychlost >= 5)
+if (global.move_speed >= 5)
 {
     draw_set_color(make_color_rgb(224, 168, 28));
     draw_text(760, 647, "MAX");
@@ -29,7 +29,7 @@ else
 {
     draw_sprite(mince, 0, 744, 647);
     draw_set_color(c_white);
-    draw_text(766, 647, string(global.rychlost * 10));
+    draw_text(766, 647, string(global.move_speed * 10));
 }
 
 draw_sprite(okno, 0, 872, 465);
@@ -78,10 +78,10 @@ if (mouse_check_button_pressed(mb_left))
 {
     if (point_in_rectangle(mx, my, 672, 465, 848, 665))
     {
-        if (global.rychlost < 5 && global.gold >= global.rychlost * 10)
+        if (global.move_speed < 5 && global.gold >= global.move_speed * 10)
         {
-            global.gold -= global.rychlost * 10;
-            global.rychlost += 1;
+            global.gold -= global.move_speed * 10;
+            global.move_speed += 1;
         }
     }
 

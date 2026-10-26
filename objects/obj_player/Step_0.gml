@@ -1,9 +1,9 @@
-if (global.skilltree_open) exit;
+
 var hor = keyboard_check(ord("D")) - keyboard_check(ord("A"));
 var ver = keyboard_check(ord("S")) - keyboard_check(ord("W"));
 
-var dx = move_speed * hor;
-var dy = move_speed * ver;
+var dx = global.move_speed * hor;
+var dy = global.move_speed * ver;
 
 x = clamp(x, 10, 1490);
 y = clamp(y, 8, 992);
@@ -28,11 +28,10 @@ else
 // Přidána kontrola kolize pro obj_strom a obj_maliny
 if (!place_meeting(x + dx, y, obj_obchod) && !place_meeting(x + dx, y, obj_voda) && !place_meeting(x + dx, y, obj_ohen) && !place_meeting(x + dx, y, obj_strom) && !place_meeting(x + dx, y, obj_maliny))
 {
-    move_and_collide(dx, 0, tilemap, undefined, undefined, undefined, move_speed, move_speed);
+    move_and_collide(dx, 0, tilemap, undefined, undefined, undefined, global.move_speed, global.move_speed);
 }
 if (!place_meeting(x, y + dy, obj_obchod) && !place_meeting(x, y + dy, obj_voda) && !place_meeting(x, y + dy, obj_ohen) && !place_meeting(x, y + dy, obj_strom) && !place_meeting(x, y + dy, obj_maliny))
 {
-    move_and_collide(0, dy, tilemap, undefined, undefined, undefined, move_speed, move_speed);
+    move_and_collide(0, dy, tilemap, undefined, undefined, undefined, global.move_speed, global.move_speed);
 }
 
-if (keyboard_check_pressed(ord("T"))) skilltree_open();
