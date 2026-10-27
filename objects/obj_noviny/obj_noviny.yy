@@ -1,9 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"obj_kartaa",
+  "%Name":"obj_noviny",
   "eventList":[],
   "managed":true,
-  "name":"obj_kartaa",
+  "name":"obj_noviny",
   "overriddenProperties":[],
   "parent":{
     "name":"Object",
@@ -27,7 +27,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_noviny",
+    "path":"sprites/spr_noviny/spr_noviny.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

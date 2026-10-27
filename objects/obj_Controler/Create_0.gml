@@ -3,7 +3,8 @@ global.playerhp = 100;
 global.maxhp= 100;
 global.plushp=0;
 global.move_speed = 2;
-
+global.pocet_item = 0;
+global.itemy_max = 25;
 
 global.return_room = noone;
 global.return_x = 0;
@@ -19,3 +20,11 @@ global.hodnota = 0;
 
 global.dealer_karta = 0;
 global.player_karta = 0;
+
+persistent = true;
+
+if (!variable_global_exists("return_room")) {
+    global.return_room = noone;
+    global.return_x = 0;
+    global.return_y = 0;
+}

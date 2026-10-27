@@ -9,9 +9,10 @@ var offset_x = 25;
     draw_text(x-offset_x, y + offset_y, "E - Vstup");
     if(keyboard_check_pressed(ord("E")))
     { 
-        global.return_room = les        ;
-        global.return_x = obj_player.x;
-        global.return_y = obj_player.y; 
-        room_goto(obchod);
+        global.return_room = room;
+global.return_x = obj_player.x;
+global.return_y = obj_player.y;
+
+room_goto(obchod);
     }
 }

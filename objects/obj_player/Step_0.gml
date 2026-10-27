@@ -35,3 +35,13 @@ if (!place_meeting(x, y + dy, obj_obchod) && !place_meeting(x, y + dy, obj_voda)
     move_and_collide(0, dy, tilemap, undefined, undefined, undefined, global.move_speed, global.move_speed);
 }
 
+var noviny = instance_nearest(x, y, obj_noviny);
+
+if(distance_to_object(obj_noviny)<5&&keyboard_check(ord("E")))
+{
+    with (noviny)
+    {
+        instance_destroy();
+    }
+    global.pocet_item++;
+}

@@ -1,29 +1,14 @@
-function karty(){
-    if (sprite_index == kary_02) {
-    	global.hodnota = 2;
-    }
-    else if (sprite_index == kary_03) {
-    	global.hodnota = 3;
-    }
-    else if (sprite_index == kary_04) {
-    	global.hodnota = 4;
-    }
-    else if (sprite_index == kary_05) {
-    	global.hodnota = 5;
-    }
-    else if (sprite_index == kary_06) {
-    	global.hodnota = 6;
-    }
-    else if (sprite_index == kary_07) {
-    	global.hodnota = 7;
-    }
-    else if (sprite_index == kary_08) {
-    	global.hodnota = 8;
-    }
-    else if (sprite_index == kary_09) {
-    	global.hodnota = 9;
-    }
-    else if (sprite_index == kary_10) {
-    	global.hodnota = 10;
+function karty(_sprite) {
+    switch (_sprite) {
+        case kary_02: return 2;
+        case kary_03: return 3;
+        case kary_04: return 4;
+        case kary_05: return 5;
+        case kary_06: return 6;
+        case kary_07: return 7;
+        case kary_08: return 8;
+        case kary_09: return 9;
+        case kary_10: return 10;
+        default: return 0;
     }
 }

@@ -1,1 +1,0 @@
-karta_vytvorena = false;
