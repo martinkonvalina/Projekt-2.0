@@ -25,7 +25,6 @@ else
     else if (sprite_index == player_left_go) sprite_index = player_left;
 }
 
-// Přidána kontrola kolize pro obj_strom a obj_maliny
 if (!place_meeting(x + dx, y, obj_obchod) && !place_meeting(x + dx, y, obj_voda) && !place_meeting(x + dx, y, obj_ohen) && !place_meeting(x + dx, y, obj_strom) && !place_meeting(x + dx, y, obj_maliny))
 {
     move_and_collide(dx, 0, tilemap, undefined, undefined, undefined, global.move_speed, global.move_speed);

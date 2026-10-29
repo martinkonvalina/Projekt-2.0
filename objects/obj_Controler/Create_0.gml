@@ -1,4 +1,4 @@
-global.gold = 1000;
+global.gold = 10;
 global.playerhp = 100;
 global.maxhp= 100;
 global.plushp=0;
