@@ -28,3 +28,5 @@ if (!variable_global_exists("return_room")) {
     global.return_x = 0;
     global.return_y = 0;
 }
+
+global.loot_tree = noone;

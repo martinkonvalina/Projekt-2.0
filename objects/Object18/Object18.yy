@@ -1,9 +1,9 @@
 {
   "$GMObject":"",
-  "%Name":"jablko",
+  "%Name":"Object18",
   "eventList":[],
   "managed":true,
-  "name":"jablko",
+  "name":"Object18",
   "overriddenProperties":[],
   "parent":{
     "name":"Object",
@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_jablko",
-    "path":"sprites/spr_jablko/spr_jablko.yy",
+    "name":"vstup_jeskyne",
+    "path":"sprites/vstup_jeskyne/vstup_jeskyne.yy",
   },
   "spriteMaskId":null,
   "visible":true,

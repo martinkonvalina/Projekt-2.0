@@ -25,11 +25,11 @@ else
     else if (sprite_index == player_left_go) sprite_index = player_left;
 }
 
-if (!place_meeting(x + dx, y, obj_obchod) && !place_meeting(x + dx, y, obj_voda) && !place_meeting(x + dx, y, obj_ohen) && !place_meeting(x + dx, y, obj_strom) && !place_meeting(x + dx, y, obj_maliny))
+if (!place_meeting(x + dx, y, obj_obchod) && !place_meeting(x + dx, y, obj_voda) && !place_meeting(x + dx, y, obj_ohen) && !place_meeting(x + dx, y, obj_kmen) && !place_meeting(x + dx, y, obj_maliny))
 {
     move_and_collide(dx, 0, tilemap, undefined, undefined, undefined, global.move_speed, global.move_speed);
 }
-if (!place_meeting(x, y + dy, obj_obchod) && !place_meeting(x, y + dy, obj_voda) && !place_meeting(x, y + dy, obj_ohen) && !place_meeting(x, y + dy, obj_strom) && !place_meeting(x, y + dy, obj_maliny))
+if (!place_meeting(x, y + dy, obj_obchod) && !place_meeting(x, y + dy, obj_voda) && !place_meeting(x, y + dy, obj_ohen) && !place_meeting(x, y + dy, obj_kmen) && !place_meeting(x, y + dy, obj_maliny))
 {
     move_and_collide(0, dy, tilemap, undefined, undefined, undefined, global.move_speed, global.move_speed);
 }
@@ -43,4 +43,18 @@ if(distance_to_object(obj_noviny)<5&&keyboard_check(ord("E")))
         instance_destroy();
     }
     global.pocet_item++;
+}
+
+var tree = instance_nearest(x, y, obj_kmen);
+
+if (tree != noone) {
+    if (point_distance(x, y, tree.x, tree.y) < 60 && keyboard_check_pressed(ord("E"))) {
+
+        if (tree.has_item && !tree.taked) {
+
+            global.pocet_item++;
+
+            tree.taked = true;
+        }
+    }
 }
