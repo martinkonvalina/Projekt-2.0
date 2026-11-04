@@ -1,10 +1,12 @@
-global.gold = 10;
+global.gold = 100;
 global.playerhp = 100;
 global.maxhp= 100;
 global.plushp=0;
 global.move_speed = 2;
 global.pocet_item = 0;
-global.itemy_max = 25;
+global.itemy_max = 5;
+global.pocet_novin = 0;
+global.pocet_jablek = 0;
 
 global.return_room = noone;
 global.return_x = 0;
@@ -13,7 +15,8 @@ global.return_y = 0;
 global.skilltree_open = false;
 
 global.rychlost = 1;
-global.cas      = 1;
+global.cas      = 20;
+global.cas_up = 1;
 global.magnet   = 1;
 
 global.hodnota = 0;
@@ -30,3 +33,5 @@ if (!variable_global_exists("return_room")) {
 }
 
 global.loot_tree = noone;
+
+

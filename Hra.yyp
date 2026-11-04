@@ -57,6 +57,8 @@
     {"id":{"name":"obchod","path":"rooms/obchod/obchod.yy",},},
     {"id":{"name":"script_gamba_dealer","path":"scripts/script_gamba_dealer/script_gamba_dealer.yy",},},
     {"id":{"name":"script_gamba","path":"scripts/script_gamba/script_gamba.yy",},},
+    {"id":{"name":"script_jablko_penize","path":"scripts/script_jablko_penize/script_jablko_penize.yy",},},
+    {"id":{"name":"script_noviny_penize","path":"scripts/script_noviny_penize/script_noviny_penize.yy",},},
     {"id":{"name":"script_rozdani_karet_dealer","path":"scripts/script_rozdani_karet_dealer/script_rozdani_karet_dealer.yy",},},
     {"id":{"name":"script_rozdani_karet","path":"scripts/script_rozdani_karet/script_rozdani_karet.yy",},},
     {"id":{"name":"script_skilltree","path":"scripts/script_skilltree/script_skilltree.yy",},},

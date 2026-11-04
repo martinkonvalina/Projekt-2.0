@@ -35,7 +35,9 @@ if (!place_meeting(x, y + dy, obj_obchod) && !place_meeting(x, y + dy, obj_voda)
 }
 
 var noviny = instance_nearest(x, y, obj_noviny);
-
+var jablko = instance_nearest(x, y, obj_jabko);
+if(global.pocet_item < global.itemy_max)
+{
 if(distance_to_object(obj_noviny)<5&&keyboard_check(ord("E")))
 {
     with (noviny)
@@ -43,8 +45,17 @@ if(distance_to_object(obj_noviny)<5&&keyboard_check(ord("E")))
         instance_destroy();
     }
     global.pocet_item++;
+    global.pocet_novin++;
 }
-
+if(distance_to_object(obj_jabko)<5&&keyboard_check(ord("E")))
+{
+    with (jablko)
+    {
+        instance_destroy();
+    }
+    global.pocet_item++;
+    global.pocet_jablek++;
+}
 var tree = instance_nearest(x, y, obj_kmen);
 
 if (tree != noone) {
@@ -57,4 +68,5 @@ if (tree != noone) {
             tree.taked = true;
         }
     }
+}
 }
