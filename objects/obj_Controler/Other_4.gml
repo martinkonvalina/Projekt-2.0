@@ -103,5 +103,5 @@ for (var i = 0; i < pocet_jablek; i++) {
 }
 }
 
-global.cas  = 20;
-alarm[0] = room_speed * 20;
+global.cas = global.max_cas;
+alarm[0] = room_speed * global.cas;
