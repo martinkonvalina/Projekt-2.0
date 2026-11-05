@@ -1,4 +1,4 @@
-move_speed = 2;
+
 
 window_set_size(1920,1080)
 

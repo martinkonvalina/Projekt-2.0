@@ -1,9 +1,9 @@
-if (global.skilltree_open) exit;
+
 var hor = keyboard_check(ord("D")) - keyboard_check(ord("A"));
 var ver = keyboard_check(ord("S")) - keyboard_check(ord("W"));
 
-var dx = move_speed * hor;
-var dy = move_speed * ver;
+var dx = global.move_speed * hor;
+var dy = global.move_speed * ver;
 
 x = clamp(x, 10, 1490);
 y = clamp(y, 8, 992);
@@ -25,14 +25,48 @@ else
     else if (sprite_index == player_left_go) sprite_index = player_left;
 }
 
-// Přidána kontrola kolize pro obj_strom a obj_maliny
-if (!place_meeting(x + dx, y, obj_obchod) && !place_meeting(x + dx, y, obj_voda) && !place_meeting(x + dx, y, obj_ohen) && !place_meeting(x + dx, y, obj_strom) && !place_meeting(x + dx, y, obj_maliny))
+if (!place_meeting(x + dx, y, obj_obchod) && !place_meeting(x + dx, y, obj_voda) && !place_meeting(x + dx, y, obj_ohen) && !place_meeting(x + dx, y, obj_kmen) && !place_meeting(x + dx, y, obj_maliny))
 {
-    move_and_collide(dx, 0, tilemap, undefined, undefined, undefined, move_speed, move_speed);
+    move_and_collide(dx, 0, tilemap, undefined, undefined, undefined, global.move_speed, global.move_speed);
 }
-if (!place_meeting(x, y + dy, obj_obchod) && !place_meeting(x, y + dy, obj_voda) && !place_meeting(x, y + dy, obj_ohen) && !place_meeting(x, y + dy, obj_strom) && !place_meeting(x, y + dy, obj_maliny))
+if (!place_meeting(x, y + dy, obj_obchod) && !place_meeting(x, y + dy, obj_voda) && !place_meeting(x, y + dy, obj_ohen) && !place_meeting(x, y + dy, obj_kmen) && !place_meeting(x, y + dy, obj_maliny))
 {
-    move_and_collide(0, dy, tilemap, undefined, undefined, undefined, move_speed, move_speed);
+    move_and_collide(0, dy, tilemap, undefined, undefined, undefined, global.move_speed, global.move_speed);
 }
 
-if (keyboard_check_pressed(ord("T"))) skilltree_open();
+var noviny = instance_nearest(x, y, obj_noviny);
+var jablko = instance_nearest(x, y, obj_jabko);
+if(global.pocet_item < global.itemy_max)
+{
+if(distance_to_object(obj_noviny)<5&&keyboard_check(ord("E")))
+{
+    with (noviny)
+    {
+        instance_destroy();
+    }
+    global.pocet_item++;
+    global.pocet_novin++;
+}
+if(distance_to_object(obj_jabko)<5&&keyboard_check(ord("E")))
+{
+    with (jablko)
+    {
+        instance_destroy();
+    }
+    global.pocet_item++;
+    global.pocet_jablek++;
+}
+var tree = instance_nearest(x, y, obj_kmen);
+
+if (tree != noone) {
+    if (point_distance(x, y, tree.x, tree.y) < 60 && keyboard_check_pressed(ord("E"))) {
+
+        if (tree.has_item && !tree.taked) {
+
+            global.pocet_item++;
+
+            tree.taked = true;
+        }
+    }
+}
+}

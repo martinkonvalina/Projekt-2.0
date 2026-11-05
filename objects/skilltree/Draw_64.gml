@@ -14,13 +14,13 @@ draw_text(960, 400, "SKILLTREE");
 draw_sprite(okno, 0, 672, 465);
 draw_sprite_ext(rychlost, 0, 760, 539, 2, 2, 0, c_white, 1);
 
-if (global.rychlost >= 1) draw_sprite(kolecko, 1, 724, 619); else draw_sprite(kolecko, 0, 724, 619);
-if (global.rychlost >= 2) draw_sprite(kolecko, 1, 742, 619); else draw_sprite(kolecko, 0, 742, 619);
-if (global.rychlost >= 3) draw_sprite(kolecko, 1, 760, 619); else draw_sprite(kolecko, 0, 760, 619);
-if (global.rychlost >= 4) draw_sprite(kolecko, 1, 778, 619); else draw_sprite(kolecko, 0, 778, 619);
-if (global.rychlost >= 5) draw_sprite(kolecko, 1, 796, 619); else draw_sprite(kolecko, 0, 796, 619);
+if (global.move_speed >= 2) draw_sprite(kolecko, 1, 724, 619); else draw_sprite(kolecko, 0, 724, 619);
+if (global.move_speed >= 3) draw_sprite(kolecko, 1, 742, 619); else draw_sprite(kolecko, 0, 742, 619);
+if (global.move_speed >= 4) draw_sprite(kolecko, 1, 760, 619); else draw_sprite(kolecko, 0, 760, 619);
+if (global.move_speed >= 5) draw_sprite(kolecko, 1, 778, 619); else draw_sprite(kolecko, 0, 778, 619);
+if (global.move_speed >= 6) draw_sprite(kolecko, 1, 796, 619); else draw_sprite(kolecko, 0, 796, 619);
 
-if (global.rychlost >= 5)
+if (global.move_speed >= 6)
 {
     draw_set_color(make_color_rgb(224, 168, 28));
     draw_text(760, 647, "MAX");
@@ -29,19 +29,19 @@ else
 {
     draw_sprite(mince, 0, 744, 647);
     draw_set_color(c_white);
-    draw_text(766, 647, string(global.rychlost * 10));
+    draw_text(766, 647, string(global.move_speed * 10));
 }
 
 draw_sprite(okno, 0, 872, 465);
 draw_sprite_ext(cas, 0, 960, 539, 2, 2, 0, c_white, 1);
 
-if (global.cas >= 1) draw_sprite(kolecko, 1, 924, 619); else draw_sprite(kolecko, 0, 924, 619);
-if (global.cas >= 2) draw_sprite(kolecko, 1, 942, 619); else draw_sprite(kolecko, 0, 942, 619);
-if (global.cas >= 3) draw_sprite(kolecko, 1, 960, 619); else draw_sprite(kolecko, 0, 960, 619);
-if (global.cas >= 4) draw_sprite(kolecko, 1, 978, 619); else draw_sprite(kolecko, 0, 978, 619);
-if (global.cas >= 5) draw_sprite(kolecko, 1, 996, 619); else draw_sprite(kolecko, 0, 996, 619);
+if (global.cas_up >= 1) draw_sprite(kolecko, 1, 924, 619); else draw_sprite(kolecko, 0, 924, 619);
+if (global.cas_up >= 2) draw_sprite(kolecko, 1, 942, 619); else draw_sprite(kolecko, 0, 942, 619);
+if (global.cas_up >= 3) draw_sprite(kolecko, 1, 960, 619); else draw_sprite(kolecko, 0, 960, 619);
+if (global.cas_up >= 4) draw_sprite(kolecko, 1, 978, 619); else draw_sprite(kolecko, 0, 978, 619);
+if (global.cas_up >= 5) draw_sprite(kolecko, 1, 996, 619); else draw_sprite(kolecko, 0, 996, 619);
 
-if (global.cas >= 5)
+if (global.cas_up >= 5)
 {
     draw_set_color(make_color_rgb(224, 168, 28));
     draw_text(960, 647, "MAX");
@@ -50,7 +50,8 @@ else
 {
     draw_sprite(mince, 0, 944, 647);
     draw_set_color(c_white);
-    draw_text(966, 647, string(global.cas * 10));
+    draw_text(966, 647, string(global.cas_up * 10));
+   
 }
 
 draw_sprite(okno, 0, 1072, 465);
@@ -78,19 +79,20 @@ if (mouse_check_button_pressed(mb_left))
 {
     if (point_in_rectangle(mx, my, 672, 465, 848, 665))
     {
-        if (global.rychlost < 5 && global.gold >= global.rychlost * 10)
+        if (global.move_speed < 5 && global.gold >= global.move_speed * 10)
         {
-            global.gold -= global.rychlost * 10;
-            global.rychlost += 1;
+            global.gold -= global.move_speed * 10;
+            global.move_speed += 1;
         }
     }
 
     if (point_in_rectangle(mx, my, 872, 465, 1048, 665))
     {
-        if (global.cas < 5 && global.gold >= global.cas * 10)
+        if (global.cas_up < 5 && global.gold >= global.cas_up * 10)
         {
-            global.gold -= global.cas * 10;
-            global.cas += 1;
+            global.gold -= global.cas_up * 10;
+            global.cas_up += 1;
+             global.cas+=10;
         }
     }
 

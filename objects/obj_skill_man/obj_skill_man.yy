@@ -1,7 +1,9 @@
 {
   "$GMObject":"",
   "%Name":"obj_skill_man",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":4,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"obj_skill_man",
   "overriddenProperties":[],
@@ -28,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite22",
-    "path":"sprites/Sprite22/Sprite22.yy",
+    "name":"prodavac",
+    "path":"sprites/prodavac/prodavac.yy",
   },
   "spriteMaskId":null,
   "visible":true,

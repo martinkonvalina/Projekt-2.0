@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"script_rozdani_karet_dealer",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"script_rozdani_karet_dealer",
+  "parent":{
+    "name":"skripty",
+    "path":"folders/skripty.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
