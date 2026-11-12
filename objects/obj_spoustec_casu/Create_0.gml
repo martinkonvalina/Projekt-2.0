@@ -1,0 +1,1 @@
+byl_v_kontaktu = false;

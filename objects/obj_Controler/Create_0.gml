@@ -15,7 +15,8 @@ global.return_y = 0;
 global.skilltree_open = false;
 
 global.rychlost = 1;
-global.cas      = 20;
+global.max_cas = 20;
+global.cas = global.max_cas;
 global.cas_up = 1;
 global.magnet   = 1;
 
@@ -34,4 +35,6 @@ if (!variable_global_exists("return_room")) {
 
 global.loot_tree = noone;
 
+
+global.prosel = false;
 

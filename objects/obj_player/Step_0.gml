@@ -25,11 +25,11 @@ else
     else if (sprite_index == player_left_go) sprite_index = player_left;
 }
 
-if (!place_meeting(x + dx, y, obj_obchod) && !place_meeting(x + dx, y, obj_voda) && !place_meeting(x + dx, y, obj_ohen) && !place_meeting(x + dx, y, obj_kmen) && !place_meeting(x + dx, y, obj_maliny))
+if (!place_meeting(x + dx, y, obj_obchod) && !place_meeting(x + dx, y, obj_voda) && !place_meeting(x + dx, y, obj_ohen) && !place_meeting(x + dx, y, obj_kmen) && !place_meeting(x + dx, y, obj_maliny)&&(global.prosel || !place_meeting(x + dx, y, obj_zabrana)))
 {
     move_and_collide(dx, 0, tilemap, undefined, undefined, undefined, global.move_speed, global.move_speed);
 }
-if (!place_meeting(x, y + dy, obj_obchod) && !place_meeting(x, y + dy, obj_voda) && !place_meeting(x, y + dy, obj_ohen) && !place_meeting(x, y + dy, obj_kmen) && !place_meeting(x, y + dy, obj_maliny))
+if (!place_meeting(x, y + dy, obj_obchod) && !place_meeting(x, y + dy, obj_voda) && !place_meeting(x, y + dy, obj_ohen) && !place_meeting(x, y + dy, obj_kmen) && !place_meeting(x, y + dy, obj_maliny)&& (global.prosel || !place_meeting(x, y + dy, obj_zabrana)))
 {
     move_and_collide(0, dy, tilemap, undefined, undefined, undefined, global.move_speed, global.move_speed);
 }

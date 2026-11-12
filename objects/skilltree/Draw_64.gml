@@ -92,7 +92,8 @@ if (mouse_check_button_pressed(mb_left))
         {
             global.gold -= global.cas_up * 10;
             global.cas_up += 1;
-             global.cas+=10;
+            global.max_cas += 10;
+}
         }
     }
 
@@ -104,7 +105,7 @@ if (mouse_check_button_pressed(mb_left))
             global.magnet += 1;
         }
     }
-}
+
 
 draw_set_halign(fa_left);
 draw_set_valign(fa_top);
