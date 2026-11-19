@@ -34,6 +34,7 @@
     {"id":{"name":"fn_1","path":"fonts/fn_1/fn_1.yy",},},
     {"id":{"name":"fn_2","path":"fonts/fn_2/fn_2.yy",},},
     {"id":{"name":"obj_Controler","path":"objects/obj_Controler/obj_Controler.yy",},},
+    {"id":{"name":"obj_exit_1","path":"objects/obj_exit_1/obj_exit_1.yy",},},
     {"id":{"name":"obj_exit","path":"objects/obj_exit/obj_exit.yy",},},
     {"id":{"name":"obj_gamba","path":"objects/obj_gamba/obj_gamba.yy",},},
     {"id":{"name":"obj_gamble_man","path":"objects/obj_gamble_man/obj_gamble_man.yy",},},
