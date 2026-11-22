@@ -83,6 +83,7 @@
     {"id":{"name":"menu","path":"sprites/menu/menu.yy",},},
     {"id":{"name":"mince","path":"sprites/mince/mince.yy",},},
     {"id":{"name":"most","path":"sprites/most/most.yy",},},
+    {"id":{"name":"obchod_pozadi","path":"sprites/obchod_pozadi/obchod_pozadi.yy",},},
     {"id":{"name":"obchod_sprite","path":"sprites/obchod_sprite/obchod_sprite.yy",},},
     {"id":{"name":"okno","path":"sprites/okno/okno.yy",},},
     {"id":{"name":"player_down_go","path":"sprites/player_down_go/player_down_go.yy",},},
