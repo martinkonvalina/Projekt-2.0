@@ -31,7 +31,7 @@ with (obj_noviny) {
     instance_destroy();
 }
 
-var pocet_novin = 10;
+var pocet_novin = 50;
 var sirka = sprite_get_width(spr_noviny);
 var vyska = sprite_get_height(spr_noviny);
 
@@ -68,7 +68,7 @@ with (obj_jabko) {
     instance_destroy();
 }
 
-var pocet_jablek = 10;
+var pocet_jablek = 50;
 var sirkaj = sprite_get_width(spr_jablko);
 var vyskaj = sprite_get_height(spr_jablko);
 

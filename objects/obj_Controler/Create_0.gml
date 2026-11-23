@@ -1,4 +1,4 @@
-global.gold = 100;
+global.gold = 1000;
 global.playerhp = 100;
 global.maxhp= 100;
 global.plushp=0;
@@ -19,6 +19,7 @@ global.max_cas = 20;
 global.cas = global.max_cas;
 global.cas_up = 1;
 global.magnet   = 1;
+global.sila = 1;
 
 global.hodnota = 0;
 

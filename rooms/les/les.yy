@@ -97,6 +97,7 @@
     {"name":"inst_10C0CDB4","path":"rooms/les/les.yy",},
     {"name":"inst_7D980043","path":"rooms/les/les.yy",},
     {"name":"inst_69660109","path":"rooms/les/les.yy",},
+    {"name":"inst_256DBBBE","path":"rooms/les/les.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -208,6 +209,7 @@
         {"$GMRInstance":"v4","%Name":"inst_44A0B61B","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_44A0B61B","objectId":{"name":"obj_voda","path":"objects/obj_voda/obj_voda.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":10.733332,"scaleY":3.1999998,"x":0.0,"y":208.0,},
         {"$GMRInstance":"v4","%Name":"inst_75726DE4","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_75726DE4","objectId":{"name":"obj_voda","path":"objects/obj_voda/obj_voda.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0666687,"scaleY":1.0666667,"x":384.99997,"y":224.0,},
         {"$GMRInstance":"v4","%Name":"inst_523555F9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_523555F9","objectId":{"name":"obj_voda","path":"objects/obj_voda/obj_voda.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":11.799995,"scaleY":3.1999998,"x":207.00003,"y":208.0,},
+        {"$GMRInstance":"v4","%Name":"inst_256DBBBE","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_256DBBBE","objectId":{"name":"obj_voda_pozadi","path":"objects/obj_voda_pozadi/obj_voda_pozadi.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":24.533333,"scaleY":13.866667,"x":0.0,"y":0.0,},
       ],"layers":[],"name":"inst_na_vodu","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
   ],
   "name":"les",
