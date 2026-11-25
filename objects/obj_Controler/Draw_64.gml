@@ -12,3 +12,13 @@ if(room == les)
 {
 draw_text(640, 30, "Zbyva cas: " + string(global.cas ) + " s");
 }
+if(room == les && global.prosel == true)
+{
+if (alarm[0] > 0) {
+    global.cas  = ceil(alarm[0] / room_speed);
+}
+    else
+    {
+        draw_text(50,100,"Dosel cas ztrata vsech itemu");
+    }
+}
