@@ -23,6 +23,6 @@ if (pocet >= 2) {
 }
 
 
-
-global.cas = global.max_cas;
-alarm[0] = room_speed * global.cas;
+if (room == les && global.prosel) {
+    alarm[0] = room_speed * global.cas;
+}

@@ -3,12 +3,7 @@ if(room == les && global.prosel == true)
 if (alarm[0] > 0) {
     global.cas  = ceil(alarm[0] / room_speed);
 }
-    else
-    {
-        global.pocet_item = 0; 
-        global.pocet_jablek=0;
-        global.pocet_novin = 0; 
-    }
+    
 }
 var blizko = false;
 
@@ -20,8 +15,14 @@ if (room == les) {
     }
 }
 
-if (blizko && keyboard_check_pressed(ord("E"))) 
+if (blizko && keyboard_check_pressed(ord("E"))&&global.pocet_item < 1) 
 {
+    global.ohen = true;
+    if(global.cas < 1)
+    {
+        global.cas = global.max_cas;
+        alarm[0] = room_speed * global.max_cas;
+    }
 randomise();
 
 with (obj_noviny) {

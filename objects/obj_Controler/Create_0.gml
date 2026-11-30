@@ -1,3 +1,5 @@
+window_set_size(1920,1080)
+
 global.gold = 1000;
 global.playerhp = 100;
 global.maxhp= 100;
@@ -39,3 +41,4 @@ global.loot_tree = noone;
 
 global.prosel = false;
 
+global.ohen = false;

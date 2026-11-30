@@ -1,6 +1,6 @@
 var kontakt = place_meeting(x, y, obj_player);
 
-if (kontakt && !byl_v_kontaktu) {
+if (kontakt && !byl_v_kontaktu&&global.ohen = true) {
 
     if (!global.prosel) {
         global.prosel = true;
