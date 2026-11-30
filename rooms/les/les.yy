@@ -97,6 +97,7 @@
     {"name":"inst_10C0CDB4","path":"rooms/les/les.yy",},
     {"name":"inst_7D980043","path":"rooms/les/les.yy",},
     {"name":"inst_69660109","path":"rooms/les/les.yy",},
+    {"name":"inst_3E07A6FD","path":"rooms/les/les.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -188,6 +189,7 @@
         {"$GMRInstance":"v4","%Name":"inst_B1D230A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_B1D230A","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":111.75556,"y":913.0,},
         {"$GMRInstance":"v4","%Name":"inst_5AA0330C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5AA0330C","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":239.87776,"y":776.0,},
         {"$GMRInstance":"v4","%Name":"inst_28294780","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_28294780","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":439.75555,"y":767.0,},
+        {"$GMRInstance":"v4","%Name":"inst_3E07A6FD","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3E07A6FD","objectId":{"name":"obj_pause","path":"objects/obj_pause/obj_pause.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":-32.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Pozadi","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Pozadi","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":63,"SerialiseWidth":94,"TileCompressedData":[
           -23,13,-3,0,-91,13,-3,0,-91,13,-3,0,-91,13,-3,0,-91,13,-3,0,-78,13,3,1879048221,28,1342177309,-10,13,

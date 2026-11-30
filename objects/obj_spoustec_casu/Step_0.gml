@@ -1,3 +1,4 @@
+if (global.paused) exit;
 var kontakt = place_meeting(x, y, obj_player);
 
 if (kontakt && !byl_v_kontaktu) {
