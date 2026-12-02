@@ -8,6 +8,7 @@ if (global.paused)
     if (keyboard_check_pressed(vk_escape))
     {
         global.paused = false;
+        audio_resume_sound(soundtrack);
         with (obj_Controler) alarm[0] = global.paused_cas;
     }
     else if (mouse_check_button_pressed(mb_left))
@@ -15,6 +16,7 @@ if (global.paused)
         if (point_in_rectangle(mx, my, px + 120, py + 130, px + 520, py + 210))
         {
             global.paused = false;
+            audio_resume_sound(soundtrack);
             with (obj_Controler) alarm[0] = global.paused_cas;
         }
 
@@ -38,6 +40,7 @@ else if (keyboard_check_pressed(vk_escape))
     else
     {
         global.paused = true;
+        audio_pause_sound(soundtrack);
 
         with (obj_Controler)
         {

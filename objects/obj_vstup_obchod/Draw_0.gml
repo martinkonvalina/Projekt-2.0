@@ -10,9 +10,15 @@ var offset_x = 25;
     if(keyboard_check_pressed(ord("E")))
     { 
         global.return_room = room;
-global.return_x = obj_player.x;
-global.return_y = obj_player.y;
+        global.return_x = obj_player.x;
+        global.return_y = obj_player.y;
 
-room_goto(obchod);
+        global.z_obchodu = true;
+        with (obj_Controler) {
+            global.cas_zbyva = alarm[0];
+            alarm[0] = -1;
+        }
+
+        room_goto(obchod);
     }
 }

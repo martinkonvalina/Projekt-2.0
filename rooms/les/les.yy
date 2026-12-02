@@ -196,8 +196,7 @@
           -3,0,-78,13,3,1879048221,28,1342177309,-10,13,-3,0,-78,13,3,1879048221,28,1342177309,-10,13,-3,0,-78,
           13,3,1879048221,28,1342177309,-10,13,-3,0,-78,13,3,1879048221,28,1342177309,-10,13,-3,0,-78,13,3,1879048221,
           28,1342177309,-10,13,-3,0,-78,13,3,1879048221,28,1342177309,-10,13,-3,0,-78,13,3,1879048221,28,1342177309,
-          -10,13,-3,0,-68,13,-26,0,-68,13,-25,0,-69,13,-24,0,-198,13,3,4,5,6,-91,13,3,12,13,14,-91,13,3,20,21,
-          22,-465,13,1,22,-281,13,1,22,-3351,13,
+          -10,13,-3,0,-68,13,-26,0,-68,13,-25,0,-69,13,-24,0,-854,13,1,22,-281,13,1,22,-3351,13,
         ],"TileDataFormat":1,},"tilesetId":{"name":"tl_Pozadi","path":"tilesets/tl_Pozadi/tl_Pozadi.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Colize","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Colize","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":63,"SerialiseWidth":94,"TileCompressedData":[
           -22,-2147483648,-5,0,-89,-2147483648,-5,0,-89,-2147483648,-5,0,-89,-2147483648,-5,0,-89,-2147483648,

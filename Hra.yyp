@@ -20,6 +20,7 @@
     {"$GMFolder":"","%Name":"npc_obchod","folderPath":"folders/Sprite/npc_obchod.yy","name":"npc_obchod","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Player","folderPath":"folders/Sprite/Player.yy","name":"Player","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"skilltree","folderPath":"folders/Sprite/skilltree.yy","name":"skilltree","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"zvuky","folderPath":"folders/zvuky.yy","name":"zvuky","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[
     {"link":"io.gamemaker.sdfshaders-1.0.0","name":"io.gamemaker.sdfshaders-1.0.0","path":"io.gamemaker.sdfshaders-1.0.0.yyp",},
@@ -71,6 +72,8 @@
     {"id":{"name":"script_rozdani_karet_dealer","path":"scripts/script_rozdani_karet_dealer/script_rozdani_karet_dealer.yy",},},
     {"id":{"name":"script_rozdani_karet","path":"scripts/script_rozdani_karet/script_rozdani_karet.yy",},},
     {"id":{"name":"script_skilltree","path":"scripts/script_skilltree/script_skilltree.yy",},},
+    {"id":{"name":"prohra","path":"sounds/prohra/prohra.yy",},},
+    {"id":{"name":"soundtrack","path":"sounds/soundtrack/soundtrack.yy",},},
     {"id":{"name":"cas","path":"sprites/cas/cas.yy",},},
     {"id":{"name":"Colize","path":"sprites/Colize/Colize.yy",},},
     {"id":{"name":"dealer","path":"sprites/dealer/dealer.yy",},},

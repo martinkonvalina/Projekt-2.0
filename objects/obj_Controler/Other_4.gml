@@ -103,5 +103,11 @@ for (var i = 0; i < pocet_jablek; i++) {
 }
 }
 
-global.cas = global.max_cas;
-alarm[0] = room_speed * global.cas;
+if (room == les) {
+    if (global.z_obchodu) {
+        global.z_obchodu = false;
+    } else {
+        global.cas = global.max_cas;
+        alarm[0] = room_speed * global.cas;
+    }
+}
