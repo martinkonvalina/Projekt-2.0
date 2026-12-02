@@ -19,6 +19,7 @@ if (alarm[0] > 0) {
 }
     else
     {
-        draw_text(150,100,"Dnes uz to staci budu pokracovat zitra");
+        draw_set_font(fn_3);
+        draw_text(640,100,"Dnes už to stači budu pokračovat zítra");
     }
 }

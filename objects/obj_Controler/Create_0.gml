@@ -18,7 +18,7 @@ global.skilltree_open = false;
 
 global.rychlost = 1;
 global.max_cas = 20;
-global.cas = global.max_cas;
+global.cas = 0;
 global.cas_up = 1;
 global.magnet   = 1;
 global.sila = 1;

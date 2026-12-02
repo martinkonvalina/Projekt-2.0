@@ -15,7 +15,7 @@ if (room == les) {
     }
 }
 
-if (blizko && keyboard_check_pressed(ord("E"))&&global.pocet_item < 1) 
+if (blizko && keyboard_check_pressed(ord("E"))&&global.pocet_item < 1&& global.cas<=0) 
 {
     global.ohen = true;
     if(global.cas < 1)
@@ -29,7 +29,7 @@ with (obj_noviny) {
     instance_destroy();
 }
 
-var pocet_novin = 50;
+var pocet_novin = 30;
 var sirka = sprite_get_width(spr_noviny);
 var vyska = sprite_get_height(spr_noviny);
 

@@ -33,6 +33,7 @@
   "resources":[
     {"id":{"name":"fn_1","path":"fonts/fn_1/fn_1.yy",},},
     {"id":{"name":"fn_2","path":"fonts/fn_2/fn_2.yy",},},
+    {"id":{"name":"fn_3","path":"fonts/fn_3/fn_3.yy",},},
     {"id":{"name":"obj_Controler","path":"objects/obj_Controler/obj_Controler.yy",},},
     {"id":{"name":"obj_exit_1","path":"objects/obj_exit_1/obj_exit_1.yy",},},
     {"id":{"name":"obj_exit","path":"objects/obj_exit/obj_exit.yy",},},
