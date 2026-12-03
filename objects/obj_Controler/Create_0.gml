@@ -42,3 +42,6 @@ global.loot_tree = noone;
 global.prosel = false;
 
 global.ohen = false;
+audio_play_sound(soundtrack, 0, true);
+global.z_obchodu = false;
+global.cas_zbyva = -1;

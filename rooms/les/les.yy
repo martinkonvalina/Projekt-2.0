@@ -97,7 +97,8 @@
     {"name":"inst_10C0CDB4","path":"rooms/les/les.yy",},
     {"name":"inst_7D980043","path":"rooms/les/les.yy",},
     {"name":"inst_69660109","path":"rooms/les/les.yy",},
-    {"name":"inst_256DBBBE","path":"rooms/les/les.yy",},
+   /* {"name":"inst_256DBBBE","path":"rooms/les/les.yy",},*/
+    {"name":"inst_3E07A6FD","path":"rooms/les/les.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -178,7 +179,7 @@
         {"$GMRInstance":"v4","%Name":"inst_7A3C2EDA","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7A3C2EDA","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":1282.7556,"y":496.06732,},
         {"$GMRInstance":"v4","%Name":"inst_2FF86CD3","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2FF86CD3","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":1340.25,"y":676.1,},
         {"$GMRInstance":"v4","%Name":"inst_4C1371F9","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4C1371F9","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":1356.0056,"y":896.1,},
-        {"$GMRInstance":"v4","%Name":"inst_61FF949F","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_61FF949F","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":1017.8722,"y":641.0333,},
+        {"$GMRInstance":"v4","%Name":"inst_61FF949F","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_61FF949F","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":1017.11664,"y":642.0673,},
         {"$GMRInstance":"v4","%Name":"inst_60DCFB24","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_60DCFB24","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":855.75,"y":639.0,},
         {"$GMRInstance":"v4","%Name":"inst_453F0EBF","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_453F0EBF","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":523.75,"y":436.88336,},
         {"$GMRInstance":"v4","%Name":"inst_18602F48","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_18602F48","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":1412.8722,"y":425.10068,},
@@ -189,13 +190,14 @@
         {"$GMRInstance":"v4","%Name":"inst_B1D230A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_B1D230A","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":111.75556,"y":913.0,},
         {"$GMRInstance":"v4","%Name":"inst_5AA0330C","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5AA0330C","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":239.87776,"y":776.0,},
         {"$GMRInstance":"v4","%Name":"inst_28294780","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_28294780","objectId":{"name":"obj_strom","path":"objects/obj_strom/obj_strom.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.6222224,"scaleY":1.6222224,"x":439.75555,"y":767.0,},
+        {"$GMRInstance":"v4","%Name":"inst_3E07A6FD","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3E07A6FD","objectId":{"name":"obj_pause","path":"objects/obj_pause/obj_pause.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":0.0,"y":-32.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Pozadi","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Pozadi","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":63,"SerialiseWidth":94,"TileCompressedData":[
           -23,13,-3,0,-91,13,-3,0,-91,13,-3,0,-91,13,-3,0,-91,13,-3,0,-78,13,3,1879048221,28,1342177309,-10,13,
           -3,0,-78,13,3,1879048221,28,1342177309,-10,13,-3,0,-78,13,3,1879048221,28,1342177309,-10,13,-3,0,-78,
           13,3,1879048221,28,1342177309,-10,13,-3,0,-78,13,3,1879048221,28,1342177309,-10,13,-3,0,-78,13,3,1879048221,
           28,1342177309,-10,13,-3,0,-78,13,3,1879048221,28,1342177309,-10,13,-3,0,-78,13,3,1879048221,28,1342177309,
-          -10,13,-3,0,-68,13,-26,0,-68,13,-25,0,-69,13,-24,0,-4488,13,
+          -10,13,-3,0,-68,13,-26,0,-68,13,-25,0,-69,13,-24,0,-854,13,1,22,-281,13,1,22,-3351,13,
         ],"TileDataFormat":1,},"tilesetId":{"name":"tl_Pozadi","path":"tilesets/tl_Pozadi/tl_Pozadi.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Colize","depth":200,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Colize","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":63,"SerialiseWidth":94,"TileCompressedData":[
           -22,-2147483648,-5,0,-89,-2147483648,-5,0,-89,-2147483648,-5,0,-89,-2147483648,-5,0,-89,-2147483648,
@@ -247,7 +249,7 @@
   "viewSettings":{
     "clearDisplayBuffer":true,
     "clearViewBackground":false,
-    "enableViews":false,
+    "enableViews":true,
     "inheritViewSettings":false,
   },
   "volume":1.0,

@@ -1,3 +1,4 @@
+if (global.paused) exit;
 if(room == les && global.prosel == true)
 {
 if (alarm[0] > 0) {
