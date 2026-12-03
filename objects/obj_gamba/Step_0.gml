@@ -1,10 +1,10 @@
 if (global.paused) exit;
 if (!rozdano) {
-    if (keyboard_check(ord("D"))) {
+    if (keyboard_check_pressed(ord("D"))) {
         sazka = min(sazka + 1, global.gold);
     }
 
-    if (keyboard_check(ord("A"))) {
+    if (keyboard_check_pressed(ord("A"))) {
         sazka = max(sazka - 1, 0);
     }
 }

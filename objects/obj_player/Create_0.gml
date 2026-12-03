@@ -1,6 +1,6 @@
 
 
-window_set_size(1920,1080)
+
 
 gpu_set_texfilter(false);
 

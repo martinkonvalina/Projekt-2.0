@@ -1,4 +1,6 @@
-global.gold = 100;
+window_set_size(1920,1080)
+
+global.gold = 1000;
 global.playerhp = 100;
 global.maxhp= 100;
 global.plushp=0;
@@ -16,9 +18,10 @@ global.skilltree_open = false;
 
 global.rychlost = 1;
 global.max_cas = 20;
-global.cas = global.max_cas;
+global.cas = 0;
 global.cas_up = 1;
 global.magnet   = 1;
+global.sila = 1;
 
 global.hodnota = 0;
 
@@ -37,6 +40,8 @@ global.loot_tree = noone;
 
 
 global.prosel = false;
+
+global.ohen = false;
 audio_play_sound(soundtrack, 0, true);
 global.z_obchodu = false;
 global.cas_zbyva = -1;

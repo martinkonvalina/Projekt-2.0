@@ -1,4 +1,6 @@
-skilltree_open();
+if(!global.skilltree_open)
+{
 
-//noviny_penize();
-jablko_penize()
+noviny_penize();
+jablko_penize();
+}
