@@ -97,7 +97,6 @@
     {"name":"inst_10C0CDB4","path":"rooms/les/les.yy",},
     {"name":"inst_7D980043","path":"rooms/les/les.yy",},
     {"name":"inst_69660109","path":"rooms/les/les.yy",},
-   /* {"name":"inst_256DBBBE","path":"rooms/les/les.yy",},*/
     {"name":"inst_3E07A6FD","path":"rooms/les/les.yy",},
   ],
   "isDnd":false,
