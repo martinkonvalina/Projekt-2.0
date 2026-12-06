@@ -10,7 +10,38 @@ draw_set_valign(fa_top);
 
 if(room == les)
 {
-draw_text(640, 30, "Zbyva cas: " + string(global.cas ) + " s");
+var sirka = 200;
+var vyska = 18;
+
+var xx = display_get_gui_width() - sirka - 30;
+var yy = 30;
+
+var pomer = global.cas / global.max_cas;
+pomer = clamp(pomer, 0, 1);
+
+draw_set_color(c_black);
+draw_rectangle(xx, yy, xx + sirka, yy + vyska, false);
+
+if (pomer > 0.5) {
+    draw_set_color(c_lime);
+}
+else if (pomer > 0.25) {
+    draw_set_color(c_yellow);
+}
+else {
+    draw_set_color(c_red);
+}
+
+draw_rectangle(xx, yy, xx + sirka * pomer, yy + vyska, false);
+
+draw_set_font(fn_4);
+draw_set_color(c_black);
+draw_set_halign(fa_right);
+draw_text(xx + sirka, yy - 22, string(global.cas) + " s");
+
+draw_set_halign(fa_center);
+draw_set_valign(fa_top);
+draw_set_color(c_white);
 }
 if(room == les && global.prosel == true)
 {
@@ -20,6 +51,12 @@ if (alarm[0] > 0) {
     else
     {
         draw_set_font(fn_3);
-        draw_text(640,100,"Dnes už to stači budu pokračovat zítra");
+        draw_text(640,20,"Dnes už to stači budu pokračovat zítra");
     }
 }
+if (global.pocet_item >= 1&& global.cas<=0) 
+{
+    draw_set_font(fn_3);
+    draw_text(640,50,"Musím prodat svoje věci než půjdu na další den");
+}
+

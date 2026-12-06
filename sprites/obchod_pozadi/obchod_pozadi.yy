@@ -19,10 +19,7 @@
   "height":768,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"2cc12929-6013-4aa7-a3de-6cd27e88de2d","blendMode":0,"displayName":"Layer 3","isLocked":false,"name":"2cc12929-6013-4aa7-a3de-6cd27e88de2d","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
-    {"$GMImageLayer":"","%Name":"c95e37cc-beb5-41c1-93a8-11ed7869af57","blendMode":0,"displayName":"Layer 2","isLocked":false,"name":"c95e37cc-beb5-41c1-93a8-11ed7869af57","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
-    {"$GMImageLayer":"","%Name":"69947761-7673-45ea-af03-336426aa72bc","blendMode":0,"displayName":"Layer 1","isLocked":false,"name":"69947761-7673-45ea-af03-336426aa72bc","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
-    {"$GMImageLayer":"","%Name":"6dc4f591-d87c-4fca-ac92-d460b5ffc858","blendMode":0,"displayName":"default","isLocked":false,"name":"6dc4f591-d87c-4fca-ac92-d460b5ffc858","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":false,},
+    {"$GMImageLayer":"","%Name":"72ea86be-7a9c-4f0f-8dff-df829c9abdbd","blendMode":0,"displayName":"default","isLocked":false,"name":"72ea86be-7a9c-4f0f-8dff-df829c9abdbd","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"obchod_pozadi",
   "nineSlice":null,

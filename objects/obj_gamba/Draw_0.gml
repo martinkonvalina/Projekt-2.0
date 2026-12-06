@@ -23,4 +23,4 @@ else {
     
 }
 
-instance_create_layer(892,417, "Instances", obj_exit_1);
+

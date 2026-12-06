@@ -56,17 +56,5 @@ if(distance_to_object(obj_jabko)<5&&keyboard_check(ord("E")))
     global.pocet_item++;
     global.pocet_jablek++;
 }
-var tree = instance_nearest(x, y, obj_kmen);
 
-if (tree != noone) {
-    if (point_distance(x, y, tree.x, tree.y) < 60 && keyboard_check_pressed(ord("E"))) {
-
-        if (tree.has_item && !tree.taked) {
-
-            global.pocet_item++;
-
-            tree.taked = true;
-        }
-    }
-}
 }
