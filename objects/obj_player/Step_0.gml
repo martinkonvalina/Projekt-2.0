@@ -46,6 +46,7 @@ if(distance_to_object(obj_noviny)<5&&keyboard_check(ord("E")))
     }
     global.pocet_item++;
     global.pocet_novin++;
+    global.celkem_sebrano++;
 }
 if(distance_to_object(obj_jabko)<5&&keyboard_check(ord("E")))
 {
@@ -55,6 +56,7 @@ if(distance_to_object(obj_jabko)<5&&keyboard_check(ord("E")))
     }
     global.pocet_item++;
     global.pocet_jablek++;
+    global.celkem_sebrano++;
 }
 
 }

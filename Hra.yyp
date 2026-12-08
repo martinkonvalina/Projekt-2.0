@@ -103,6 +103,7 @@
     {"id":{"name":"obchod_pozadi","path":"sprites/obchod_pozadi/obchod_pozadi.yy",},},
     {"id":{"name":"obchod_sprite","path":"sprites/obchod_sprite/obchod_sprite.yy",},},
     {"id":{"name":"okno","path":"sprites/okno/okno.yy",},},
+    {"id":{"name":"peniz","path":"sprites/peniz/peniz.yy",},},
     {"id":{"name":"player_down_go","path":"sprites/player_down_go/player_down_go.yy",},},
     {"id":{"name":"player_down","path":"sprites/player_down/player_down.yy",},},
     {"id":{"name":"player_down1","path":"sprites/player_down1/player_down1.yy",},},

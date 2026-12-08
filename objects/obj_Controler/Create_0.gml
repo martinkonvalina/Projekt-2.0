@@ -45,3 +45,11 @@ global.ohen = false;
 audio_play_sound(soundtrack, 0, true);
 global.z_obchodu = false;
 global.cas_zbyva = -1;
+
+global.nwm = 0;
+
+
+global.celkem = 0;
+global.noviny_max = 0;
+global.jablka_max  = 0;
+global.celkem_sebrano = 0;

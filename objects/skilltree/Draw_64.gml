@@ -106,9 +106,9 @@ if (mouse_check_button_pressed(mb_left))
     {
         if (global.rychlost < 5 && global.gold >= global.rychlost* 10)
         {
-            global.gold -= global.move_speed * 10;
+            global.gold -= global.rychlost * 10;
             global.rychlost +=1
-            global.move_speed += 0.5;
+            global.move_speed += 0.2;
         }
     }
 
@@ -141,9 +141,11 @@ if (mouse_check_button_pressed(mb_left))
             global.itemy_max +=5;
         }
     }
+    
+
 }
+    draw_set_halign(fa_center);
+    draw_set_valign(fa_top);
+    draw_set_color(c_black);
 
 
-draw_set_halign(fa_left);
-draw_set_valign(fa_top);
-draw_set_color(c_white);

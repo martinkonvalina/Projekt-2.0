@@ -20,6 +20,7 @@ if (room == les) {
 if (global.blizko && keyboard_check_pressed(ord("E"))&&global.pocet_item < 1&& global.cas<=0) 
 {
     global.ohen = true;
+     global.celkem_sebrano = 0;
     if(global.cas < 1)
     {
         global.cas = global.max_cas;
@@ -33,7 +34,7 @@ with (obj_noviny) {
 
 var pocet_novin = 30;
 var sirka = sprite_get_width(spr_noviny);
-var vyska = sprite_get_height(spr_noviny);
+var vyska = sprite_get_height(spr_noviny); 
 
 for (var i = 0; i < pocet_novin; i++) {
 
@@ -52,6 +53,7 @@ for (var i = 0; i < pocet_novin; i++) {
             obj_noviny.image_xscale = 0.3;
             obj_noviny.image_yscale = 0.3;
             umisteno = true;
+           
         }
 
         pokusy++;
@@ -82,6 +84,7 @@ for (var i = 0; i < pocet_jablek; i++) {
             obj_jabko.image_xscale = 0.3;
             obj_jabko.image_yscale = 0.3;
             umistenoj = true;
+            
         }
 
         pokusyj++;
