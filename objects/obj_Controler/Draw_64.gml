@@ -1,13 +1,17 @@
+if(room !=Konec)
+{
 draw_set_font(fn_1);
 draw_set_color(c_yellow);
 draw_sprite_ext(peniz, 0, 12, 28, 0.5, 0.5, 0, c_white, 1);
 draw_text(100, 10, "Money: " + string(global.gold));
 draw_set_color(c_purple);
 draw_text(100, 40, "Itemy: " + string(global.pocet_item) + " / " + string(global.itemy_max));
-
+    
+}
 draw_set_color(c_white);
 draw_set_halign(fa_center);
 draw_set_valign(fa_top);
+
 
 if(room == les)
 {
@@ -92,7 +96,7 @@ if (room == les)
     
     draw_set_font(fn_4);
     draw_set_halign(fa_right);
-    draw_set_color(c_white);
+    draw_set_color(c_black);
 
     draw_text(xx + sirka, yy - 22, "Itemy: " + string(sebrano) + " / " + string(maximum));
 
@@ -107,4 +111,11 @@ if (room == les)
     draw_set_halign(fa_center);
     draw_set_valign(fa_top);
     draw_set_color(c_black);
+    
+    if(maximum == sebrano)
+    {
+        room_goto(Konec);
+    }
 }
+
+
