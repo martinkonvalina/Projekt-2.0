@@ -108,7 +108,7 @@ if (mouse_check_button_pressed(mb_left))
         {
             global.gold -= global.rychlost * 10;
             global.rychlost +=1
-            global.move_speed += 0.2;
+            global.move_speed += 0.15;
         }
     }
 

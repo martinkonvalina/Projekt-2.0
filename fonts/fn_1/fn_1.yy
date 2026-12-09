@@ -449,8 +449,8 @@
   "maintainGms1Font":false,
   "name":"fn_1",
   "parent":{
-    "name":"Hra",
-    "path":"Hra.yyp",
+    "name":"Fonts",
+    "path":"folders/Fonts.yy",
   },
   "pointRounding":0,
   "ranges":[
